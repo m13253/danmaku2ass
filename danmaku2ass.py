@@ -118,8 +118,8 @@ def ProbeCommentFormat(f):
 #     no:        A sequence of 1, 2, 3, ..., used for sorting
 #     comment:   The content of the comment
 #     pos:       0 for regular moving comment,
-#                1 for bottom centered comment,
-#                2 for top centered comment,
+#                1 for top centered comment,
+#                2 for bottom centered comment,
 #                3 for reversed moving comment
 #     color:     Font color represented in 0xRRGGBB,
 #                e.g. 0xffffff for white
@@ -366,7 +366,7 @@ def ReadCommentDanDanPlay(f, fontsize):
             no = i
             comment = comment_item['m']
             pos = int(pos)
-            pos = {1: 0, 4: 1, 5: 2}[pos]
+            pos = {1: 0, 4: 2, 5: 1}[pos]
             color = int(color)
             size = fontsize
             height = (comment.count('\n') + 1) * size
